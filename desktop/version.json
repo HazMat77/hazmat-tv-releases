@@ -1,0 +1,10 @@
+{
+  "versionCode": 285,
+  "versionName": "1.16.213",
+  "downloadUrl": "https://github.com/HazMat77/hazmat-tv-releases/releases/download/desktop-1.16.213/HazMatTV-1.16.213-win64.zip",
+  "downloadUrlWindows": "https://github.com/HazMat77/hazmat-tv-releases/releases/download/desktop-1.16.213/HazMatTV-1.16.213-win64.zip",
+  "sha256Windows": "1fda720f8e001416873f09088c934da92aa7717749cac5acdb2a38c508fd11d2",
+  "downloadUrlLinux": "https://github.com/HazMat77/hazmat-tv-releases/releases/download/desktop-1.16.213/HazMatTV-1.16.213-linux-x64.tar.gz",
+  "sha256Linux": "616408fd2ecf58eec8806f0101738e81e8991772b43211836b98d029dff644c8",
+  "releaseNotes": "1.16.213 - The PC version now matches HazMat TV 1.16.213: the new layouts, a sound boost button in the player (up to 400%), and in menus you can choose another site or type a new search again. Verify sites and the built-in hidden web page reader are in the TV app only."
+}
