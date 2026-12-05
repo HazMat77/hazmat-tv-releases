@@ -1,7 +1,7 @@
 {
-    "versionCode":  6,
-    "versionName":  "0.2.3-test",
-    "apk":  "https://raw.githubusercontent.com/HazMat77/hazmat-tv-releases/main/unicharge/UniCharge-test-0.2.3-universal.apk",
-    "md5":  "61cbd776497ad89aeae1a69a87983158",
-    "notes":  "Ontario winter road conditions along the route"
+    "versionCode":  7,
+    "versionName":  "0.2.4-test",
+    "apk":  "https://raw.githubusercontent.com/HazMat77/hazmat-tv-releases/main/unicharge/UniCharge-test-0.2.4-universal.apk",
+    "md5":  "69466acc7d6aacfcb63a6198e6a7dd65",
+    "notes":  "Street-level map after planning, compact trip panel, honest stop errors, long trips on highways"
 }
