@@ -1,7 +1,7 @@
 {
-    "versionCode":  9,
-    "versionName":  "0.2.6-test",
-    "apk":  "https://raw.githubusercontent.com/HazMat77/hazmat-tv-releases/main/unicharge/UniCharge-test-0.2.6-universal.apk",
-    "md5":  "0e4a838484fbd2371eeac6195770fdec",
-    "notes":  "Long EV trips: charge to 100% for long gaps, wider Level 2 search, Tesla adapter option, clear gap messages"
+    "versionCode":  10,
+    "versionName":  "0.2.7-test",
+    "apk":  "https://raw.githubusercontent.com/HazMat77/hazmat-tv-releases/main/unicharge/UniCharge-test-0.2.7-universal.apk",
+    "md5":  "0f0aca33da6d71707ede43513ca5c3d3",
+    "notes":  "3D street-level driving view with a 3D vehicle, sharper icons and map, voice pin fixes"
 }
