@@ -1,7 +1,7 @@
 {
-    "versionCode":  11,
-    "versionName":  "0.2.8-test",
-    "apk":  "https://raw.githubusercontent.com/HazMat77/hazmat-tv-releases/main/unicharge/UniCharge-test-0.2.8-universal.apk",
-    "md5":  "eb163a9265032d04df03eaa7fd435c86",
-    "notes":  "Faster trip planning, 3D drive view fix, search suggestions while typing, low-volume warning"
+    "versionCode":  12,
+    "versionName":  "0.3.0-test",
+    "apk":  "https://raw.githubusercontent.com/HazMat77/hazmat-tv-releases/main/unicharge/UniCharge-test-0.3.0-universal.apk",
+    "md5":  "df433bd006e9d744c23936b2c1a085ff",
+    "notes":  "New map: Mapbox (3D buildings, day/night lighting) on the phone and in Android Auto"
 }
