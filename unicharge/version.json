@@ -1,7 +1,7 @@
 {
-    "versionCode":  10,
-    "versionName":  "0.2.7-test",
-    "apk":  "https://raw.githubusercontent.com/HazMat77/hazmat-tv-releases/main/unicharge/UniCharge-test-0.2.7-universal.apk",
-    "md5":  "0f0aca33da6d71707ede43513ca5c3d3",
-    "notes":  "3D street-level driving view with a 3D vehicle, sharper icons and map, voice pin fixes"
+    "versionCode":  11,
+    "versionName":  "0.2.8-test",
+    "apk":  "https://raw.githubusercontent.com/HazMat77/hazmat-tv-releases/main/unicharge/UniCharge-test-0.2.8-universal.apk",
+    "md5":  "eb163a9265032d04df03eaa7fd435c86",
+    "notes":  "Faster trip planning, 3D drive view fix, search suggestions while typing, low-volume warning"
 }
