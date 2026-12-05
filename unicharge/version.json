@@ -1,7 +1,7 @@
 {
-    "versionCode":  13,
-    "versionName":  "0.3.1-test",
-    "apk":  "https://raw.githubusercontent.com/HazMat77/hazmat-tv-releases/main/unicharge/UniCharge-test-0.3.1-universal.apk",
-    "md5":  "18ba900915a5f27ce1f107bd131c2794",
-    "notes":  "Mapbox search for places, suggestions and gas stations, with backups"
+    "versionCode":  14,
+    "versionName":  "0.3.2-test",
+    "apk":  "https://raw.githubusercontent.com/HazMat77/hazmat-tv-releases/main/unicharge/UniCharge-test-0.3.2-universal.apk",
+    "md5":  "45da64d189c2b3c9dff083f413ceb3ec",
+    "notes":  "Google-like Navigation map with live traffic (default); Map look setting"
 }
