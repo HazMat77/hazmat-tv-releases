@@ -1,7 +1,7 @@
 {
-    "versionCode":  4,
-    "versionName":  "0.2.1-test",
-    "apk":  "https://raw.githubusercontent.com/HazMat77/hazmat-tv-releases/main/unicharge/UniCharge-test-0.2.1-universal.apk",
-    "md5":  "107751d29850197c19beb08442c198c9",
-    "notes":  "Highway-first routes, fast-charger detours, alerts, winter mode, exit signs, auto-update"
+    "versionCode":  5,
+    "versionName":  "0.2.2-test",
+    "apk":  "https://raw.githubusercontent.com/HazMat77/hazmat-tv-releases/main/unicharge/UniCharge-test-0.2.2-universal.apk",
+    "md5":  "3e0d272d4a747859fbbb34f176e4d267",
+    "notes":  "Street-level map after planning, next-stop card, temperature-based winter mode, reports without a code, Ontario 511 events"
 }
