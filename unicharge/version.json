@@ -1,7 +1,7 @@
 {
-    "versionCode":  7,
-    "versionName":  "0.2.4-test",
-    "apk":  "https://raw.githubusercontent.com/HazMat77/hazmat-tv-releases/main/unicharge/UniCharge-test-0.2.4-universal.apk",
-    "md5":  "69466acc7d6aacfcb63a6198e6a7dd65",
-    "notes":  "Street-level map after planning, compact trip panel, honest stop errors, long trips on highways"
+    "versionCode":  8,
+    "versionName":  "0.2.5-test",
+    "apk":  "https://raw.githubusercontent.com/HazMat77/hazmat-tv-releases/main/unicharge/UniCharge-test-0.2.5-universal.apk",
+    "md5":  "04637ada679d339943a195699bbb0070",
+    "notes":  "Report gas prices; prices on gas lists, cheapest gas and the planner; no tester code needed"
 }
