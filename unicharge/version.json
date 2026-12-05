@@ -1,7 +1,7 @@
 {
-    "versionCode":  12,
-    "versionName":  "0.3.0-test",
-    "apk":  "https://raw.githubusercontent.com/HazMat77/hazmat-tv-releases/main/unicharge/UniCharge-test-0.3.0-universal.apk",
-    "md5":  "df433bd006e9d744c23936b2c1a085ff",
-    "notes":  "New map: Mapbox (3D buildings, day/night lighting) on the phone and in Android Auto"
+    "versionCode":  13,
+    "versionName":  "0.3.1-test",
+    "apk":  "https://raw.githubusercontent.com/HazMat77/hazmat-tv-releases/main/unicharge/UniCharge-test-0.3.1-universal.apk",
+    "md5":  "18ba900915a5f27ce1f107bd131c2794",
+    "notes":  "Mapbox search for places, suggestions and gas stations, with backups"
 }
