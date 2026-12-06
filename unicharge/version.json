@@ -1,7 +1,7 @@
 {
-    "versionCode":  23,
-    "versionName":  "0.4.1-test",
-    "apk":  "https://raw.githubusercontent.com/HazMat77/hazmat-tv-releases/main/unicharge/UniCharge-test-0.4.1-universal.apk",
-    "md5":  "6ca8735583eb4f983aaa5ed77b8b53c8",
-    "notes":  "Walking and biking routes with distance and time for each way of getting there; Transit button"
+    "versionCode":  24,
+    "versionName":  "0.4.2-test",
+    "apk":  "https://raw.githubusercontent.com/HazMat77/hazmat-tv-releases/main/unicharge/UniCharge-test-0.4.2-universal.apk",
+    "md5":  "389ef78e65fb511b1f6d9200c4b45d2d",
+    "notes":  "Reads battery and fuel from the car (Android Auto) or estimates it; re-plans a stop if the next one is out of reach; say I am at 40 percent"
 }
