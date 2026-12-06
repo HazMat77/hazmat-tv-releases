@@ -1,7 +1,7 @@
 {
-    "versionCode":  19,
-    "versionName":  "0.3.7-test",
-    "apk":  "https://raw.githubusercontent.com/HazMat77/hazmat-tv-releases/main/unicharge/UniCharge-test-0.3.7-universal.apk",
-    "md5":  "322bd3e5065bce1708c5227be4b7ecd1",
-    "notes":  "Gas prices in dollars per litre; Report price button"
+    "versionCode":  20,
+    "versionName":  "0.3.8-test",
+    "apk":  "https://raw.githubusercontent.com/HazMat77/hazmat-tv-releases/main/unicharge/UniCharge-test-0.3.8-universal.apk",
+    "md5":  "8df2c953116951ec4b11d8ceae712f9f",
+    "notes":  "Gas and diesel trip range uses highway fuel use; stops with a fifth of a tank left"
 }
