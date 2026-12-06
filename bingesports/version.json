@@ -1,8 +1,8 @@
 {
-  "versionCode": 45,
-  "versionName": "1.0.44",
-  "downloadUrl": "https://raw.githubusercontent.com/HazMat77/hazmat-tv-releases/main/bingesports/BingeSports-1.0.44-universal.apk",
+  "versionCode": 46,
+  "versionName": "1.0.45",
+  "downloadUrl": "https://raw.githubusercontent.com/HazMat77/hazmat-tv-releases/main/bingesports/BingeSports-1.0.45-universal.apk",
   "downloadUrlArm64": "",
   "downloadUrlArm32": "",
-  "releaseNotes": "New Women's College Basketball section in the top bar, next to College Basketball: every game from ESPN's schedule with its stream list. Updated stream finders."
+  "releaseNotes": "More games and streams from LiveLive and NTV. Updated stream finders."
 }
