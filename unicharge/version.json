@@ -1,7 +1,7 @@
 {
-    "versionCode":  30,
-    "versionName":  "0.5.0-test",
-    "apk":  "https://raw.githubusercontent.com/HazMat77/hazmat-tv-releases/main/unicharge/UniCharge-test-0.5.0-universal.apk",
-    "md5":  "72ade6738cd12fb1e9cde658dd874999",
-    "notes":  "Speed limits, school zones, speed cameras, driver reports ahead, share my ETA, border waits, road cameras, truck parking, trip cost, charger status, French and Spanish voice"
+    "versionCode":  31,
+    "versionName":  "0.5.1-test",
+    "apk":  "https://raw.githubusercontent.com/HazMat77/hazmat-tv-releases/main/unicharge/UniCharge-test-0.5.1-universal.apk",
+    "md5":  "1afb3c0cf17ffcb327dcfba016590a70",
+    "notes":  "Document scanning for commercial drivers (scan, save, upload to dispatch email); trial and company codes"
 }
