@@ -1,7 +1,7 @@
 {
-    "versionCode":  14,
-    "versionName":  "0.3.2-test",
-    "apk":  "https://raw.githubusercontent.com/HazMat77/hazmat-tv-releases/main/unicharge/UniCharge-test-0.3.2-universal.apk",
-    "md5":  "45da64d189c2b3c9dff083f413ceb3ec",
-    "notes":  "Google-like Navigation map with live traffic (default); Map look setting"
+    "versionCode":  15,
+    "versionName":  "0.3.3-test",
+    "apk":  "https://raw.githubusercontent.com/HazMat77/hazmat-tv-releases/main/unicharge/UniCharge-test-0.3.3-universal.apk",
+    "md5":  "2c5c512f7aade07a42309078159c4643",
+    "notes":  "Navigation map polish: compass moved"
 }
