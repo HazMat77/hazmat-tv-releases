@@ -1,7 +1,7 @@
 {
-    "versionCode":  28,
-    "versionName":  "0.4.6-test",
-    "apk":  "https://raw.githubusercontent.com/HazMat77/hazmat-tv-releases/main/unicharge/UniCharge-test-0.4.6-universal.apk",
-    "md5":  "b4efbcd9d88ba23ed044359acc063a0b",
-    "notes":  "Spoken destinations start the trip by themselves; the car's make, model, fuel type and level are picked up from Android Auto; diesel stations and truck stops for diesel vehicles"
+    "versionCode":  29,
+    "versionName":  "0.4.7-test",
+    "apk":  "https://raw.githubusercontent.com/HazMat77/hazmat-tv-releases/main/unicharge/UniCharge-test-0.4.7-universal.apk",
+    "md5":  "86fe8ead881cd5c7fd61fa76ee283561",
+    "notes":  "Bluetooth OBD-II adapter support: fuel level and VIN (Settings)"
 }
