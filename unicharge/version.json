@@ -1,7 +1,7 @@
 {
-    "versionCode":  21,
-    "versionName":  "0.3.9-test",
-    "apk":  "https://raw.githubusercontent.com/HazMat77/hazmat-tv-releases/main/unicharge/UniCharge-test-0.3.9-universal.apk",
-    "md5":  "6e10795a80ce29268a45cc8829e11c5b",
-    "notes":  "Restaurant search knows what each place serves; take me to a Chinese restaurant goes to the closest"
+    "versionCode":  22,
+    "versionName":  "0.4.0-test",
+    "apk":  "https://raw.githubusercontent.com/HazMat77/hazmat-tv-releases/main/unicharge/UniCharge-test-0.4.0-universal.apk",
+    "md5":  "fe234f7b258de43fcd4c800e8d0df1b3",
+    "notes":  "More natural voice: online voice with signal, road names read the way people say them"
 }
