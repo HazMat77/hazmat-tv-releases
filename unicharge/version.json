@@ -1,7 +1,7 @@
 {
-    "versionCode":  18,
-    "versionName":  "0.3.6-test",
-    "apk":  "https://raw.githubusercontent.com/HazMat77/hazmat-tv-releases/main/unicharge/UniCharge-test-0.3.6-universal.apk",
-    "md5":  "6cea32505cde80a4110d404232997b94",
-    "notes":  "Gas prices show on searched stations and map pins"
+    "versionCode":  19,
+    "versionName":  "0.3.7-test",
+    "apk":  "https://raw.githubusercontent.com/HazMat77/hazmat-tv-releases/main/unicharge/UniCharge-test-0.3.7-universal.apk",
+    "md5":  "322bd3e5065bce1708c5227be4b7ecd1",
+    "notes":  "Gas prices in dollars per litre; Report price button"
 }
