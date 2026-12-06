@@ -1,7 +1,7 @@
 {
-    "versionCode":  27,
-    "versionName":  "0.4.5-test",
-    "apk":  "https://raw.githubusercontent.com/HazMat77/hazmat-tv-releases/main/unicharge/UniCharge-test-0.4.5-universal.apk",
-    "md5":  "ef16e63164bae7505316f639651f2226",
-    "notes":  "Mexico is no longer treated as the USA (units, chargers, price reports)"
+    "versionCode":  28,
+    "versionName":  "0.4.6-test",
+    "apk":  "https://raw.githubusercontent.com/HazMat77/hazmat-tv-releases/main/unicharge/UniCharge-test-0.4.6-universal.apk",
+    "md5":  "b4efbcd9d88ba23ed044359acc063a0b",
+    "notes":  "Spoken destinations start the trip by themselves; the car's make, model, fuel type and level are picked up from Android Auto; diesel stations and truck stops for diesel vehicles"
 }
