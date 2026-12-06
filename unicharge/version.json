@@ -1,7 +1,7 @@
 {
-    "versionCode":  15,
-    "versionName":  "0.3.3-test",
-    "apk":  "https://raw.githubusercontent.com/HazMat77/hazmat-tv-releases/main/unicharge/UniCharge-test-0.3.3-universal.apk",
-    "md5":  "2c5c512f7aade07a42309078159c4643",
-    "notes":  "Navigation map polish: compass moved"
+    "versionCode":  16,
+    "versionName":  "0.3.4-test",
+    "apk":  "https://raw.githubusercontent.com/HazMat77/hazmat-tv-releases/main/unicharge/UniCharge-test-0.3.4-universal.apk",
+    "md5":  "a489e3ae82513c081aece1e613e98192",
+    "notes":  "Android Auto: listed as a navigation/maps app like Waze"
 }
