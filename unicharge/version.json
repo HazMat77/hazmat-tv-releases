@@ -1,7 +1,7 @@
 {
-    "versionCode":  20,
-    "versionName":  "0.3.8-test",
-    "apk":  "https://raw.githubusercontent.com/HazMat77/hazmat-tv-releases/main/unicharge/UniCharge-test-0.3.8-universal.apk",
-    "md5":  "8df2c953116951ec4b11d8ceae712f9f",
-    "notes":  "Gas and diesel trip range uses highway fuel use; stops with a fifth of a tank left"
+    "versionCode":  21,
+    "versionName":  "0.3.9-test",
+    "apk":  "https://raw.githubusercontent.com/HazMat77/hazmat-tv-releases/main/unicharge/UniCharge-test-0.3.9-universal.apk",
+    "md5":  "6e10795a80ce29268a45cc8829e11c5b",
+    "notes":  "Restaurant search knows what each place serves; take me to a Chinese restaurant goes to the closest"
 }
