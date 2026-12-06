@@ -1,7 +1,7 @@
 {
-    "versionCode":  22,
-    "versionName":  "0.4.0-test",
-    "apk":  "https://raw.githubusercontent.com/HazMat77/hazmat-tv-releases/main/unicharge/UniCharge-test-0.4.0-universal.apk",
-    "md5":  "fe234f7b258de43fcd4c800e8d0df1b3",
-    "notes":  "More natural voice: online voice with signal, road names read the way people say them"
+    "versionCode":  23,
+    "versionName":  "0.4.1-test",
+    "apk":  "https://raw.githubusercontent.com/HazMat77/hazmat-tv-releases/main/unicharge/UniCharge-test-0.4.1-universal.apk",
+    "md5":  "6ca8735583eb4f983aaa5ed77b8b53c8",
+    "notes":  "Walking and biking routes with distance and time for each way of getting there; Transit button"
 }
