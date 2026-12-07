@@ -1,7 +1,7 @@
 {
-    "versionCode":  38,
-    "versionName":  "0.9.0-test",
-    "apk":  "https://raw.githubusercontent.com/HazMat77/hazmat-tv-releases/main/unicharge/UniCharge-test-0.9.0-universal.apk",
-    "md5":  "f3578850367d56ac58e3b17cdb46fc56",
-    "notes":  "Weather along the way: spoken trip briefing five minutes into a drive"
+    "versionCode":  39,
+    "versionName":  "0.10.0-test",
+    "apk":  "https://raw.githubusercontent.com/HazMat77/hazmat-tv-releases/main/unicharge/UniCharge-test-0.10.0-universal.apk",
+    "md5":  "3fe670893ea9b2b5fbbd43d559bd729d",
+    "notes":  "Live traffic on the next 80 km: delay, slow spots on the map, mention in the trip briefing"
 }
