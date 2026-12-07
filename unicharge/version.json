@@ -1,7 +1,7 @@
 {
-    "versionCode":  34,
-    "versionName":  "0.6.2-test",
-    "apk":  "https://raw.githubusercontent.com/HazMat77/hazmat-tv-releases/main/unicharge/UniCharge-test-0.6.2-universal.apk",
-    "md5":  "65986babba8db9bebdfb3dbee0280328",
-    "notes":  "Load calculator for commercial drivers: distance, time, fuel and what a load pays after costs"
+    "versionCode":  35,
+    "versionName":  "0.7.0-test",
+    "apk":  "https://raw.githubusercontent.com/HazMat77/hazmat-tv-releases/main/unicharge/UniCharge-test-0.7.0-universal.apk",
+    "md5":  "366f17ea2982b5f1edcc8303fcd51a91",
+    "notes":  "EV battery level through an OBD adapter (20 community EV lists), optional anonymous data sharing"
 }
