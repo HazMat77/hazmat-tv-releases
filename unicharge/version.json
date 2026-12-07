@@ -1,7 +1,7 @@
 {
-    "versionCode":  33,
-    "versionName":  "0.6.1-test",
-    "apk":  "https://raw.githubusercontent.com/HazMat77/hazmat-tv-releases/main/unicharge/UniCharge-test-0.6.1-universal.apk",
-    "md5":  "718f8d2cf65097abcf726bc46a07d10d",
-    "notes":  "Voice picker (every voice on the phone) and voice styles: calm, warm, deep, bright"
+    "versionCode":  34,
+    "versionName":  "0.6.2-test",
+    "apk":  "https://raw.githubusercontent.com/HazMat77/hazmat-tv-releases/main/unicharge/UniCharge-test-0.6.2-universal.apk",
+    "md5":  "65986babba8db9bebdfb3dbee0280328",
+    "notes":  "Load calculator for commercial drivers: distance, time, fuel and what a load pays after costs"
 }
