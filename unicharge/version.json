@@ -1,7 +1,7 @@
 {
-    "versionCode":  39,
-    "versionName":  "0.10.0-test",
-    "apk":  "https://raw.githubusercontent.com/HazMat77/hazmat-tv-releases/main/unicharge/UniCharge-test-0.10.0-universal.apk",
-    "md5":  "3fe670893ea9b2b5fbbd43d559bd729d",
-    "notes":  "Live traffic on the next 80 km: delay, slow spots on the map, mention in the trip briefing"
+    "versionCode":  40,
+    "versionName":  "0.10.1-test",
+    "apk":  "https://raw.githubusercontent.com/HazMat77/hazmat-tv-releases/main/unicharge/UniCharge-test-0.10.1-universal.apk",
+    "md5":  "52f07e2f43a5019b0f8e61644e02de02",
+    "notes":  "Live traffic now from TomTom (better coverage outside big cities), with road works, jams and closures in the briefing"
 }
