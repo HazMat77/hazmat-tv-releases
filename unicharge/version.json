@@ -1,7 +1,7 @@
 {
-    "versionCode":  32,
-    "versionName":  "0.6.0-test",
-    "apk":  "https://raw.githubusercontent.com/HazMat77/hazmat-tv-releases/main/unicharge/UniCharge-test-0.6.0-universal.apk",
-    "md5":  "b54faaa50017399e3fc87a922785c138",
-    "notes":  "Weigh-station status and alerts, truck parking (live state sensors + driver reports), truck-stop ratings, IFTA mileage and fuel helper"
+    "versionCode":  33,
+    "versionName":  "0.6.1-test",
+    "apk":  "https://raw.githubusercontent.com/HazMat77/hazmat-tv-releases/main/unicharge/UniCharge-test-0.6.1-universal.apk",
+    "md5":  "718f8d2cf65097abcf726bc46a07d10d",
+    "notes":  "Voice picker (every voice on the phone) and voice styles: calm, warm, deep, bright"
 }
