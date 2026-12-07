@@ -1,7 +1,7 @@
 {
-    "versionCode":  41,
-    "versionName":  "0.11.0-test",
-    "apk":  "https://raw.githubusercontent.com/HazMat77/hazmat-tv-releases/main/unicharge/UniCharge-test-0.11.0-universal.apk",
-    "md5":  "6d4099e32bc761c1f471ca0a952c6125",
-    "notes":  "Two new map looks under Settings: TomTom (trial) and a free detailed map"
+    "versionCode":  42,
+    "versionName":  "0.12.0-test",
+    "apk":  "https://raw.githubusercontent.com/HazMat77/hazmat-tv-releases/main/unicharge/UniCharge-test-0.12.0-universal.apk",
+    "md5":  "6e118e5f612087261fa3ebfdd2f3492a",
+    "notes":  "New UniCharge map design (free, day and night); live traffic keeps working when the server is off"
 }
