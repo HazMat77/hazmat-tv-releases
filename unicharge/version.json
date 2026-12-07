@@ -1,7 +1,7 @@
 {
-    "versionCode":  35,
-    "versionName":  "0.7.0-test",
-    "apk":  "https://raw.githubusercontent.com/HazMat77/hazmat-tv-releases/main/unicharge/UniCharge-test-0.7.0-universal.apk",
-    "md5":  "366f17ea2982b5f1edcc8303fcd51a91",
-    "notes":  "EV battery level through an OBD adapter (20 community EV lists), optional anonymous data sharing"
+    "versionCode":  36,
+    "versionName":  "0.8.0-test",
+    "apk":  "https://raw.githubusercontent.com/HazMat77/hazmat-tv-releases/main/unicharge/UniCharge-test-0.8.0-universal.apk",
+    "md5":  "d5c0055a66895bcc8f24e9a832a4d3cc",
+    "notes":  "Driver corrections for entrances and docks, 'not ideal' feedback on stops and routes, learns your vehicle's real energy use"
 }
