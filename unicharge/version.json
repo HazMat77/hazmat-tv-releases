@@ -1,7 +1,7 @@
 {
-    "versionCode":  37,
-    "versionName":  "0.8.1-test",
-    "apk":  "https://raw.githubusercontent.com/HazMat77/hazmat-tv-releases/main/unicharge/UniCharge-test-0.8.1-universal.apk",
-    "md5":  "ae47eae796ed9dcbeb8ff761b027f7d1",
-    "notes":  "Road names: only numbered highways get 'Hwy' in front"
+    "versionCode":  38,
+    "versionName":  "0.9.0-test",
+    "apk":  "https://raw.githubusercontent.com/HazMat77/hazmat-tv-releases/main/unicharge/UniCharge-test-0.9.0-universal.apk",
+    "md5":  "f3578850367d56ac58e3b17cdb46fc56",
+    "notes":  "Weather along the way: spoken trip briefing five minutes into a drive"
 }
