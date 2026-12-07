@@ -1,7 +1,7 @@
 {
-    "versionCode":  43,
-    "versionName":  "0.12.1-test",
-    "apk":  "https://raw.githubusercontent.com/HazMat77/hazmat-tv-releases/main/unicharge/UniCharge-test-0.12.1-universal.apk",
-    "md5":  "43a32fcb71695062d446908b983b51bb",
-    "notes":  "Map data credit no longer covers the screen: it shows briefly at start and lives in Settings"
+    "versionCode":  44,
+    "versionName":  "0.12.2-test",
+    "apk":  "https://raw.githubusercontent.com/HazMat77/hazmat-tv-releases/main/unicharge/UniCharge-test-0.12.2-universal.apk",
+    "md5":  "be8c4fd48d4b89abcfedc50440398ec5",
+    "notes":  "Map data credit now disappears after 5 seconds"
 }
