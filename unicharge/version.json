@@ -1,7 +1,7 @@
 {
-    "versionCode":  44,
-    "versionName":  "0.12.2-test",
-    "apk":  "https://raw.githubusercontent.com/HazMat77/hazmat-tv-releases/main/unicharge/UniCharge-test-0.12.2-universal.apk",
-    "md5":  "be8c4fd48d4b89abcfedc50440398ec5",
-    "notes":  "Map data credit now disappears after 5 seconds"
+    "versionCode":  45,
+    "versionName":  "0.13.0-test",
+    "apk":  "https://raw.githubusercontent.com/HazMat77/hazmat-tv-releases/main/unicharge/UniCharge-test-0.13.0-universal.apk",
+    "md5":  "351eec143f197f5d1396046535822d09",
+    "notes":  "Hotel booking preview (test mode only: no room is booked, do not enter a real card)"
 }
