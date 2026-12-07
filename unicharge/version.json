@@ -1,7 +1,7 @@
 {
-    "versionCode":  31,
-    "versionName":  "0.5.1-test",
-    "apk":  "https://raw.githubusercontent.com/HazMat77/hazmat-tv-releases/main/unicharge/UniCharge-test-0.5.1-universal.apk",
-    "md5":  "1afb3c0cf17ffcb327dcfba016590a70",
-    "notes":  "Document scanning for commercial drivers (scan, save, upload to dispatch email); trial and company codes"
+    "versionCode":  32,
+    "versionName":  "0.6.0-test",
+    "apk":  "https://raw.githubusercontent.com/HazMat77/hazmat-tv-releases/main/unicharge/UniCharge-test-0.6.0-universal.apk",
+    "md5":  "b54faaa50017399e3fc87a922785c138",
+    "notes":  "Weigh-station status and alerts, truck parking (live state sensors + driver reports), truck-stop ratings, IFTA mileage and fuel helper"
 }
