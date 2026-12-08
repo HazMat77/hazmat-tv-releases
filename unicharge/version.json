@@ -1,7 +1,7 @@
 {
-    "md5":  "89f8eae53163681d5b8326c50a035c8e",
-    "apk":  "https://raw.githubusercontent.com/HazMat77/hazmat-tv-releases/main/unicharge/AtlasDrive-test-0.14.1-universal.apk",
-    "versionCode":  51,
-    "versionName":  "0.14.1-test",
-    "notes":  "Voice: \"take me to X\" now tolerates filler words and works for places you haven't saved. Fixed a TLS handshake failure during trip planning (switched the Android networking engine)."
+    "md5": "cd708cabe42f3b58f69be853ce2064f0",
+    "apk": "https://raw.githubusercontent.com/HazMat77/hazmat-tv-releases/main/unicharge/AtlasDrive-test-0.16.1-universal.apk",
+    "versionCode": 56,
+    "versionName": "0.16.1-alpha",
+    "notes": "Account-authenticated hotel checkout with stricter link/stay/price validation, routing fixes (cancellation handling, honoring toll avoidance, trucks never fall back to car routing on long trips), stale OBD EV readings now clear after three failed polls, and early groundwork for subscription plans (not yet billed)."
 }
