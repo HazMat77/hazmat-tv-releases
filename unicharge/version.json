@@ -1,7 +1,7 @@
 {
-    "md5":  "c00f747323f180715abb87fb9ca07eef",
-    "apk":  "https://raw.githubusercontent.com/HazMat77/hazmat-tv-releases/main/unicharge/UniCharge-test-0.13.1-universal.apk",
-    "versionCode":  46,
-    "versionName":  "0.13.1-test",
-    "notes":  "Server moved to a new VPS (api.atlasdrive.cloud) -- no feature changes"
+    "versionCode": 47,
+    "versionName": "0.13.2-test",
+    "apk": "https://raw.githubusercontent.com/HazMat77/hazmat-tv-releases/main/unicharge/UniCharge-test-0.13.2-universal.apk",
+    "md5": "6679dc89cd68506925ccbe9a270092c0",
+    "notes": "Hotel search: can now search any destination, not just current location. Restaurants nearby now includes fast-food places (McDonald's, Tim Hortons, pizza, etc)."
 }
