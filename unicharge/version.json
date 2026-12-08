@@ -1,7 +1,7 @@
-{
-    "versionCode": 49,
-    "versionName": "0.13.4-test",
-    "apk": "https://raw.githubusercontent.com/HazMat77/hazmat-tv-releases/main/unicharge/UniCharge-test-0.13.4-universal.apk",
-    "md5": "6acce791d6a3512677a1d1f47e69017a",
-    "notes": "Added Hydrogen and Propane vehicle fuel types. On Android Auto, the fuel/charger quick button now shows Gas, Diesel, Hydrogen, Propane or Chargers depending on the selected vehicle; propane/hydrogen station search only shows confirmed stations since they're rare."
+﻿{
+    "md5":  "e708a7cf202457fe6853f27e63c7c249",
+    "apk":  "https://raw.githubusercontent.com/HazMat77/hazmat-tv-releases/main/unicharge/AtlasDrive-test-0.14.0-universal.apk",
+    "versionCode":  50,
+    "versionName":  "0.14.0-test",
+    "notes":  "Rebranded to Atlas Drive. Existing UniCharge testers: please reinstall using the Downloader code to get the new app."
 }
