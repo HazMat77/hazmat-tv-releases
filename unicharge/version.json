@@ -1,7 +1,7 @@
-﻿{
-    "md5":  "e708a7cf202457fe6853f27e63c7c249",
-    "apk":  "https://raw.githubusercontent.com/HazMat77/hazmat-tv-releases/main/unicharge/AtlasDrive-test-0.14.0-universal.apk",
-    "versionCode":  50,
-    "versionName":  "0.14.0-test",
-    "notes":  "Rebranded to Atlas Drive. Existing UniCharge testers: please reinstall using the Downloader code to get the new app."
+{
+    "md5":  "89f8eae53163681d5b8326c50a035c8e",
+    "apk":  "https://raw.githubusercontent.com/HazMat77/hazmat-tv-releases/main/unicharge/AtlasDrive-test-0.14.1-universal.apk",
+    "versionCode":  51,
+    "versionName":  "0.14.1-test",
+    "notes":  "Voice: \"take me to X\" now tolerates filler words and works for places you haven't saved. Fixed a TLS handshake failure during trip planning (switched the Android networking engine)."
 }
