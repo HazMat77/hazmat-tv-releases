@@ -1,7 +1,7 @@
 {
-    "versionCode": 48,
-    "versionName": "0.13.3-test",
-    "apk": "https://raw.githubusercontent.com/HazMat77/hazmat-tv-releases/main/unicharge/UniCharge-test-0.13.3-universal.apk",
-    "md5": "5acda82e465cea86657e9c81414ae9d8",
-    "notes": "Restaurants nearby now checks every Mapbox food category (Tim Hortons, pizza places, etc). Mic no longer covers the destination box's search arrow. Main menu collapses to just the destination box by default (More options to expand). Hotels added to the Android Auto Find menu."
+    "versionCode": 49,
+    "versionName": "0.13.4-test",
+    "apk": "https://raw.githubusercontent.com/HazMat77/hazmat-tv-releases/main/unicharge/UniCharge-test-0.13.4-universal.apk",
+    "md5": "6acce791d6a3512677a1d1f47e69017a",
+    "notes": "Added Hydrogen and Propane vehicle fuel types. On Android Auto, the fuel/charger quick button now shows Gas, Diesel, Hydrogen, Propane or Chargers depending on the selected vehicle; propane/hydrogen station search only shows confirmed stations since they're rare."
 }
