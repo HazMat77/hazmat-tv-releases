@@ -1,7 +1,7 @@
 {
-    "versionCode":  45,
-    "versionName":  "0.13.0-test",
-    "apk":  "https://raw.githubusercontent.com/HazMat77/hazmat-tv-releases/main/unicharge/UniCharge-test-0.13.0-universal.apk",
-    "md5":  "351eec143f197f5d1396046535822d09",
-    "notes":  "Hotel booking preview (test mode only: no room is booked, do not enter a real card)"
+    "md5":  "c00f747323f180715abb87fb9ca07eef",
+    "apk":  "https://raw.githubusercontent.com/HazMat77/hazmat-tv-releases/main/unicharge/UniCharge-test-0.13.1-universal.apk",
+    "versionCode":  46,
+    "versionName":  "0.13.1-test",
+    "notes":  "Server moved to a new VPS (api.atlasdrive.cloud) -- no feature changes"
 }
