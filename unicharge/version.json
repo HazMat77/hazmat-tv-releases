@@ -1,7 +1,7 @@
 {
-    "md5": "86c4dca3108caaee26b11db80bb96b20",
-    "apk": "https://raw.githubusercontent.com/HazMat77/hazmat-tv-releases/main/unicharge/AtlasDrive-test-0.20.2-universal.apk",
-    "versionCode": 63,
-    "versionName": "0.20.2-alpha",
-    "notes": "Email sign-in now verifies your address with a one-time code sent to your inbox (existing accounts verify once on next sign-in), plus Android Auto map style switching."
+    "md5": "8c7c306e04cddceac47d8dbba8e1f6c0",
+    "apk": "https://raw.githubusercontent.com/HazMat77/hazmat-tv-releases/main/unicharge/AtlasDrive-test-0.20.3-universal.apk",
+    "versionCode": 64,
+    "versionName": "0.20.3-alpha",
+    "notes": "Fixes long trips failing to plan with Avoid tolls on (regressed by the last patch)."
 }
