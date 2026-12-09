@@ -1,7 +1,7 @@
 {
-    "md5": "c3bfc3bfeeff36decffb76c7ddc6777c",
-    "apk": "https://raw.githubusercontent.com/HazMat77/hazmat-tv-releases/main/unicharge/AtlasDrive-test-0.20.1-universal.apk",
-    "versionCode": 62,
-    "versionName": "0.20.1-alpha",
-    "notes": "Fixes long trips (over ~1500 km) failing to plan entirely when Avoid tolls was on; Valhalla still honors toll avoidance on every leg."
+    "md5": "86c4dca3108caaee26b11db80bb96b20",
+    "apk": "https://raw.githubusercontent.com/HazMat77/hazmat-tv-releases/main/unicharge/AtlasDrive-test-0.20.2-universal.apk",
+    "versionCode": 63,
+    "versionName": "0.20.2-alpha",
+    "notes": "Email sign-in now verifies your address with a one-time code sent to your inbox (existing accounts verify once on next sign-in), plus Android Auto map style switching."
 }
