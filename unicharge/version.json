@@ -1,7 +1,7 @@
 {
-    "md5": "458e90d49ce4f4a16211e12e67dea693",
-    "apk": "https://raw.githubusercontent.com/HazMat77/hazmat-tv-releases/main/unicharge/AtlasDrive-test-0.20.0-universal.apk",
-    "versionCode": 61,
-    "versionName": "0.20.0-alpha",
-    "notes": "Satellite and terrain map options, denser day/night map labels at street zoom, native Android 12+ splash screen, persistent driving camera tilt shared with Android Auto, phone cockpit view while parked, read-only fleet vehicle list, optional lane-validity display on routes, and persistent phone accent color choice."
+    "md5": "c3bfc3bfeeff36decffb76c7ddc6777c",
+    "apk": "https://raw.githubusercontent.com/HazMat77/hazmat-tv-releases/main/unicharge/AtlasDrive-test-0.20.1-universal.apk",
+    "versionCode": 62,
+    "versionName": "0.20.1-alpha",
+    "notes": "Fixes long trips (over ~1500 km) failing to plan entirely when Avoid tolls was on; Valhalla still honors toll avoidance on every leg."
 }
