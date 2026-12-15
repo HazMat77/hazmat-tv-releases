@@ -1,8 +1,8 @@
 {
-    "versionCode":  "5",
-    "versionName":  "1.0.4",
-    "downloadUrl":  "https://raw.githubusercontent.com/HazMat77/hazmat-tv-releases/main/binge-multi/BingeMulti-1.0.4-universal.apk",
+    "versionCode":  "6",
+    "versionName":  "1.0.5",
+    "downloadUrl":  "https://raw.githubusercontent.com/HazMat77/hazmat-tv-releases/main/binge-multi/BingeMulti-1.0.5-universal.apk",
     "downloadUrlArm64":  "",
     "downloadUrlArm32":  "",
-    "releaseNotes":  "1.0.4 - Removed the 24/7, Anime, and Radio browsing sections from the top bar and settings. 1.0.3 - Binge Multi Language is now built from the proven Binge Hazmat codebase (the original Full Player-based source's custom multi-language scraper/TMDB work could not be recovered after being overwritten). Same Starfleet scrapers, resolver, and TMDB integration as Binge Hazmat, rebranded, plus a sign-in lock screen tied to a hardcoded server address for this GitHub release."
+    "releaseNotes":  "1.0.5 - Fixed remaining 'Binge Hazmat' branding text in the hub's top bar/sidebar. The EPG (TV guide) fetch now parses the XMLTV guide in Rust (native code) instead of Kotlin, for a faster sync on large guides. Added a Language setting (Settings): selecting one or more languages narrows movies, TV, debrid sources, and the Live TV 'By Country' list to those languages (English always stays available as a fallback when no match exists). 1.0.4 - Removed the 24/7, Anime, and Radio browsing sections from the top bar and settings. 1.0.3 - Binge Multi Language is now built from the proven Binge Hazmat codebase (the original Full Player-based source's custom multi-language scraper/TMDB work could not be recovered after being overwritten). Same Starfleet scrapers, resolver, and TMDB integration as Binge Hazmat, rebranded, plus a sign-in lock screen tied to a hardcoded server address for this GitHub release."
 }
