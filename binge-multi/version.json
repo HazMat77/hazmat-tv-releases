@@ -1,0 +1,8 @@
+{
+    "versionCode":  "4",
+    "versionName":  "1.0.3",
+    "downloadUrl":  "https://raw.githubusercontent.com/HazMat77/hazmat-tv-releases/main/binge-multi/BingeMulti-1.0.3-universal.apk",
+    "downloadUrlArm64":  "",
+    "downloadUrlArm32":  "",
+    "releaseNotes":  "1.0.3 - Binge Multi Language is now built from the proven Binge Hazmat codebase (the original Full Player-based source's custom multi-language scraper/TMDB work could not be recovered after being overwritten). Same Starfleet scrapers, resolver, and TMDB integration as Binge Hazmat, rebranded, plus a sign-in lock screen tied to a hardcoded server address for this GitHub release."
+}
