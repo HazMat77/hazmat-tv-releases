@@ -1,8 +1,8 @@
 {
-  "versionCode": "21",
-  "versionName": "1.2.1",
-  "downloadUrl": "https://raw.githubusercontent.com/HazMat77/hazmat-tv-releases/main/hazmat-iptv/HazMatIPTV-1.2.1-universal.apk",
+  "versionCode": "22",
+  "versionName": "1.2.2",
+  "downloadUrl": "https://raw.githubusercontent.com/HazMat77/hazmat-tv-releases/main/hazmat-iptv/HazMatIPTV-1.2.2-universal.apk",
   "downloadUrlArm64": "",
   "downloadUrlArm32": "",
-  "releaseNotes": "1.2.1 - Movies and TV Shows are back, with the same widgets, title pages and layouts as HazMat TV. Trailers play by themselves inside the app. Pick an actor to see everything they are in. Sports has rows for today's games and a page for each game with records, TV channels, top players and leaders, plus the channels of your own provider that carry it. Your providers, favorites and settings are kept."
+  "releaseNotes": "1.2.2 - Made for many subscriptions: a title is now looked up in all of your subscriptions at once (100 of them in well under a second), and Live TV, the guide and search show all of them, not only the one added last. Movies, shows and channels can be added to Favorites, which show as rows on Home. Channels and the guide load much faster after a start, and Live TV shows its first rows at once. Fixed: titles written with a language mark in front (|EN| ...) were missed, and holding OK could add two channels instead of one.\n\n1.2.1 - Movies and TV Shows are back, with the same widgets, title pages and layouts as HazMat TV. Trailers play by themselves inside the app. Pick an actor to see everything they are in. Sports has rows for today's games and a page for each game with records, TV channels, top players and leaders, plus the channels of your own provider that carry it. Your providers, favorites and settings are kept."
 }
