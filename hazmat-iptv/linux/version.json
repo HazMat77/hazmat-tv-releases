@@ -1,0 +1,10 @@
+{
+  "versionCode": "22",
+  "versionName": "1.2.2",
+  "downloadUrl": "https://raw.githubusercontent.com/HazMat77/hazmat-tv-releases/main/hazmat-iptv/linux/HazMatIPTV-1.2.2-linux-x64.tar.xz",
+  "downloadUrlLinux": "https://raw.githubusercontent.com/HazMat77/hazmat-tv-releases/main/hazmat-iptv/linux/HazMatIPTV-1.2.2-linux-x64.tar.xz",
+  "sha256Linux": "2f8b89e6d3a100030a708225ed80688f61b2bd7719c3819bb4295379b9ef41ee",
+  "downloadUrlLinuxDeb": "https://raw.githubusercontent.com/HazMat77/hazmat-tv-releases/main/hazmat-iptv/linux/HazMatIPTV-1.2.2-linux-x64.deb",
+  "sha256LinuxDeb": "797edfb9fe1d90afb340a08670dd20787db1e9a2f51fb1c17771976692e82e20",
+  "releaseNotes": "1.2.2 - The first HazMat IPTV for Linux, with the same screens, layouts and settings as the Android app. The mpv player is fetched at the first start; VLC is fetched only if it is ever needed."
+}
